@@ -8,3 +8,5 @@ Arena data is split across two file types: **DAT** files and **TMD** files.
 
 ## TMD files
 **TMD** files, like the extension suggests, contain the TMD data for an arena. Arena models do not contain the ring ropes, which are generated and animated at runtime.
+
+TMD data is loaded to the location in `0x80106e34` in RAM during game initialization.
